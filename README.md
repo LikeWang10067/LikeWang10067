@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @LikeWang003
+- 👋 Hi, I’m Like
 - 👀 I’m interested in PIR, PQC, Minecraft
 - 🌱 I’m currently learning Cryptography
 - 💞️ I’m looking to collaborate on zkp application
